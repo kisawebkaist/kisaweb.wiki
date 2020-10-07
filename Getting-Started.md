@@ -4,3 +4,4 @@ After cloning this repository and navigating to the root directory (contains .gi
 1. `pip install -r requirements.txt`
 2. `pre-commit install`
 3. `pre-commit autoupdate`
+4. `git config core.hookspath .githooks`
