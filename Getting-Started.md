@@ -7,4 +7,4 @@ After cloning this repository and navigating to the root directory (contains .gi
 4. `pre-commit autoupdate`
 5. `git config core.hookspath .githooks`
 6. `cd web` (or however else you can move into the `kisaweb/web` directory with the `manage.py` file)
-7. `python3 manage.py migrate`
+7. `python3 manage.py migrate` (or `py manage.py migrate` for Windows)
