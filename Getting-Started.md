@@ -6,3 +6,4 @@ After cloning this repository and navigating to the root directory (contains .gi
 3. `pre-commit install`
 4. `pre-commit autoupdate`
 5. `git config core.hookspath .githooks`
+6. `python3 manage.py migrate`
