@@ -10,7 +10,7 @@ We are using Git branching as our workflow. The following are the main branches/
       - Example: `bug/1/events/user`
       - Example: `bug/1-2-3/general/user`
  - Hotfix branch: This type of branch is used to fix bugs in the master branch directly. This is the only branch that is allowed to be based on the master branch. Naming convention:
-   * `hf/<issue_num>[-<issue_num>-...]/<app_name>/<user_name>` - `<user_name>` can be name of developer for easier identification. If the feature is not app specific, use `general` for `<app_name>`.
+   * `hf/<issue_num>[-<issue_num>-...]/<app_name>[-<app_name>-...]/<user_name>` - `<user_name>` can be name of developer for easier identification. If the feature is not app specific, use `general` for `<app_name>`.
       - Example: `hf/1/events/user`
       - Example: `hf/1-2-3/general/user`
  - Release branch: This type of branch is used when releasing a version to the master branch. The develop branch is branched into a release branch and after all tests/review are complete, is merged to master branch with a tag. Naming convention:
