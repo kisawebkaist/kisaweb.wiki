@@ -6,19 +6,20 @@
 3. [Things to keep in mind](#things-to-keep-in-mind)
 
 ## Pushing changes <a name="pushing-changes"></a>
-- `git status`
+After cloning the repository, the changes you make will remain on your system until you push them to the repository. This is done by staging files and creating commits before pushing. When you're satisfied with the progress on your branch, follow these steps to push your local changes to the repository:
+1. `git status`
 	- Notice all the files which are under the "Changes not staged for commit" section.
-- `git add <file name>`
+2. `git add <file name>`
 	- This will add the file to the staging area. Make sure to only add files you have personally created or modified. You may use the output from `git status` to easily get the `<file name>` to use here.
-- `git commit -m "<commit message>`
-	- Commit your changes once you have stages all the required files. Make sure the commit message is something meaningful, so the changes can be somewhat inferred from the message alone. 
-- `git push`
+3. `git commit -m "<commit message>`
+	- Commit your changes once you have staged all the required files. Make sure the commit message is something meaningful, so the changes can be somewhat inferred from the message alone. 
+4. `git push`
 	- After this step your contribution is complete.
 ## Working with branches <a name="working-with-branches"></a>
 - List all branches: `git branch -a`
 - Switch to a different branch: `git checkout <branch-name>`
-- Create and switch to a new branch: `git checkout -b <branch-name>`
-- You may wish to create another branch instead of commiting directly to a feature branch if the change is big and experimental and you want to preserve your work on the feature branch so far. To do this, do the following:
+- Create and switch to a new branch based on the current branch: `git checkout -b <branch-name>`
+- You may wish to create another branch instead of commiting directly to a feature branch if the change is big and experimental and you want to preserve your work on the feature branch so far. To do this, do the following while on `<feature-branch>`:
 	- `git checkout -b <exp-branch-name>`
 		- Create a new branch based on `<feature-branch>` and work on it. If you are satisfied with your work, you can then merge this experimental branch into your feature branch. Commit all your changes to this branch and then move on to the next step.
 	- `git checkout <feature-branch>`
@@ -32,7 +33,7 @@
 	- Doing this will stage all changes. This is considered bad practice and you may push unwanted changes to the repository.
 - When staging files to be committed, select the files carefully. You **DO NOT** want to push IDE/environment-specific files to the repository. For example, VS Code creates a folder called `./vscode` and IntelliJ IDEA creates a folder called `./idea`. These should never be pushed to the repository.  
 In case of such files or folders, add exceptions to `.gitignore`.  
-Look at the output of `git status` and make sure the files you are staging have either been modifided by you, or you know that file is required to be in the repository. If you are confused, ask another more experienced member.
+Look at the output of `git status` and make sure the files you are staging have either been modifided by you, or you are certain that file is required to be in the repository. If you are confused or unsure, ask another more experienced member.
 - Obscure commit messages are to be avoided as much as possible. The commit message does **not** represent your current status with your tasks, it summarizes the changes you have commited in a coherent manner.
 	- **Good** commit messages: 
 		- *Improved responsiveness of post div*
@@ -46,4 +47,4 @@ Look at the output of `git status` and make sure the files you are staging have 
 		- Either add an exception in `.gitignore` or delete the cached files on your system before staging files to be committed.
 	- Media files created through the website or admin panel (via upload to the server).
 - If you make any changes to the models in `models.py` make sure to run `python manage.py makemigrations` and commit these migration files to the repository.
-- In the event that someone has made a change to the `models.py` file in an app, remember to delete your local `db.sqlite3` file. After deleting it, run `python manage.py migrate`. In the event the change in `models.py` modified the tables in the database, not deleting the old database file will create many errors.
+- In the event that someone has made a change to the `models.py` file in an app, you might want to delete your local `db.sqlite3` file. After deleting it, run `python manage.py migrate`. In the event the change in `models.py` modified the tables in the database, this may cause errors in some instances.
