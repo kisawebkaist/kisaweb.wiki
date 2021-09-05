@@ -19,7 +19,7 @@ After cloning the repository, the changes you make will remain on your system un
 - List all branches: `git branch -a`
 - Switch to a different branch: `git checkout <branch-name>`
 - Create and switch to a new branch based on the current branch: `git checkout -b <branch-name>`
-- You may wish to create another branch instead of commiting directly to a feature branch if the change is big and experimental and you want to preserve your work on the feature branch so far. To do this, do the following while on `<feature-branch>`:
+- You may wish to create another branch instead of committing directly to a feature branch if the change is big and experimental and you want to preserve your work on the feature branch so far. To do this, do the following while on `<feature-branch>`:
 	- `git checkout -b <exp-branch-name>`
 		- Create a new branch based on `<feature-branch>` and work on it. If you are satisfied with your work, you can then merge this experimental branch into your feature branch. Commit all your changes to this branch and then move on to the next step.
 	- `git checkout <feature-branch>`
@@ -31,10 +31,10 @@ After cloning the repository, the changes you make will remain on your system un
 ## Things to keep in mind <a name="things-to-keep-in-mind"></a>
 - Do **NOT** do `git add .`
 	- Doing this will stage all changes. This is considered bad practice and you may push unwanted changes to the repository.
-- When staging files to be committed, select the files carefully. You **DO NOT** want to push IDE/environment-specific files to the repository. For example, VS Code creates a folder called `./vscode` and IntelliJ IDEA creates a folder called `./idea`. These should never be pushed to the repository.  
+- When staging files to be committed, select the files carefully. You **DO NOT** want to push IDE/environment-specific files to the repository. For example, VS Code creates a folder called `.vscode` and IntelliJ IDEA creates a folder called `.idea`. These should never be pushed to the repository.  
 In case of such files or folders, add exceptions to `.gitignore`.  
-Look at the output of `git status` and make sure the files you are staging have either been modifided by you, or you are certain that file is required to be in the repository. If you are confused or unsure, ask another more experienced member.
-- Obscure commit messages are to be avoided as much as possible. The commit message does **not** represent your current status with your tasks, it summarizes the changes you have commited in a coherent manner.
+Look at the output of `git status` and make sure the files you are staging have either been modified by you, or you are certain that file is required to be in the repository. If you are confused or unsure, ask another more experienced member.
+- Obscure commit messages are to be avoided as much as possible. The commit message does **not** represent your current status with your tasks, it summarizes the changes you have committed in a coherent manner.
 	- **Good** commit messages: 
 		- *Improved responsiveness of post div*
 		- *Implemented new search functionality*
