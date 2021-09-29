@@ -1,4 +1,6 @@
-Make sure Python3.8 is installed in your local machine. Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
+Make sure Python3.8 is installed on your local machine. Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
+- Make a new virtual environment in current directory: `python3 -m venv [venv-name]`
+    - [venv-name] is conventionally `env` or `venv`. But, you can use whatever name you want.
 
 After cloning this repository and navigating to the root directory (contains .gitignore), activate the virtual environment and run the following commands:
 1. `pip install -U pip`
@@ -7,6 +9,8 @@ After cloning this repository and navigating to the root directory (contains .gi
 4. `pre-commit autoupdate`
 5. `git config core.hookspath .githooks`
 6. `cd web` (or however else you can move into the `kisaweb/web` directory with the `manage.py` file)
-7. Follow instruction on Facebook Group on how to setup .env.dev file inside kisaweb/web directory
+7. Acquire the `env.dev` file from Slack and place in the current directory ( `kisaweb/web` ) directory
+    - Prepend a `.` to the `env.dev` file to make it `.env.dev`. This will make it a hidden file (will not show up in file explorer).
 8. `python3 manage.py migrate` (or `py manage.py migrate` for Windows)
+    - Will apply all the existing migrations to the database (It will basically create all the tables in the database for each app).
 9. `python3 manage.py runserver`
