@@ -30,7 +30,7 @@ After cloning the repository, the changes you make will remain on your system un
 	- `git branch -d <exp-branch-name>`
 		- You may now delete your experimental branch.
 ## Updating branch by pulling from `develop` <a name="updating-from-develop"></a>
-Here is the procedure for updating your feature branch from develop. I will give the commands to do this from the command line (it is possible to do this by making a pull request on the GitHub website, but doing it from the command line is preferable and easier)
+As teams work on their own tasks and new apps are released, older feature branches will become outdated. To remedy this, you should periodically update your branch by merging with develop. I will give the commands to do this from the command line (it is possible to do this by making a pull request on the GitHub website, but doing it from the command line is preferable and easier)
 Execute these following commands in order:
 - `git checkout develop`
 - `git pull`
