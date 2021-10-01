@@ -14,3 +14,5 @@ After cloning this repository and navigating to the root directory (contains .gi
 8. `python3 manage.py migrate` (or `py manage.py migrate` for Windows)
     - Will apply all the existing migrations to the database (It will basically create all the tables in the database for each app).
 9. `python3 manage.py runserver`
+
+If you fail in one of those steps, please restart this procedure in a different folder of your computer, and try to collect as many logs as possible. If you again face with a similar issue, feel free to request a help in the `#help` channel of the slack workspace.
