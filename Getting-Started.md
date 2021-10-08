@@ -8,6 +8,8 @@ After cloning this repository and navigating to the root directory (contains .gi
 3. `pre-commit install`
 4. `pre-commit autoupdate`
 5. `git config core.hookspath .githooks`
+6. `git checkout [branch-name]`
+    - `[branch-name]` is the branch you would like to work on (e.g. `feat/36/faq`)
 6. `cd web` (or however else you can move into the `kisaweb/web` directory with the `manage.py` file)
 7. Acquire the `env.dev` file from Slack and place in the current directory ( `kisaweb/web` ) directory
     - Prepend a `.` to the `env.dev` file to make it `.env.dev`. This will make it a hidden file (will not show up in file explorer).
