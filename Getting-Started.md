@@ -1,4 +1,7 @@
-Make sure Python3.8 is installed on your local machine. Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
+# ### ## # Make sure Python **3.8** is installed on your local machine. 
+
+
+Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
 - Make a new virtual environment in current directory: `python3 -m venv [venv-name]`
     - [venv-name] is conventionally `env` or `venv`. But, you can use whatever name you want.
 
