@@ -1,4 +1,4 @@
-# ### ## # Make sure Python **3.8** is installed on your local machine. 
+Make sure Python **3.8** is installed on your local machine. 
 
 
 Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
