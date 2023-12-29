@@ -1,5 +1,6 @@
-Make sure Python **3.8** is installed on your local machine. 
+Make sure Python **3.8** is installed on your local machine.
 
+It will not work with Python 3.11
 
 Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
 - Make a new virtual environment in current directory: `python3 -m venv [venv-name]`
