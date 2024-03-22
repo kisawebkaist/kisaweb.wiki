@@ -3,7 +3,7 @@ Make sure Python **3.8** is installed on your local machine.
 It will not work with Python 3.11 or higher
 
 Create a [virtual environment](https://docs.python.org/3/library/venv.html) for this project.
-- Make a new virtual environment in current directory: `python3 -m venv [venv-name]`
+- Make a new virtual environment in current directory: `python3.8 -m venv [venv-name]`
     - [venv-name] is conventionally `env` or `venv`. But, you can use whatever name you want.
 
 After cloning this repository and navigating to the root directory (contains .gitignore), activate the virtual environment and run the following commands:
